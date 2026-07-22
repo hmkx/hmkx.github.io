@@ -94,10 +94,12 @@ h2 {
     background-color: #FFF;
 }
 
-.page-container .inner .container,
-.page-container .inner .container-md {
-    max-width: 50%;
-}   
+@media (min-width: 992px) {
+    .page-container .inner .container,
+    .page-container .inner .container-md {
+        max-width: 50%;
+    }
+}
 
 @media (max-width: 600px){
     .fasmaller {
