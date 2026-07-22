@@ -86,17 +86,18 @@ h2 {
 .page-container .inner {
     position: relative;
     width: 100%;
-    max-width: 90%;
+    max-width: 85%;
     margin: 0 auto;
     overflow: hidden;
     box-sizing: border-box;
     padding: 20px 30px;
     background-color: #FFF;
 }
+
 .page-container .inner .container,
 .page-container .inner .container-md {
-    max-width: 100%;
-}
+    max-width: 50%;
+}   
 
 @media (max-width: 600px){
     .fasmaller {
