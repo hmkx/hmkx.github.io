@@ -40,8 +40,9 @@
                                 <center>&dagger;Visual Information Lab, University of Bristol, UK</center>
                                 <center>&Dagger;Immersive Content & Comms Research, BT, UK</center>
                                 </br>
-                                <h6><p></p>
+                                <h6><p>
                                     <a href='https://arxiv.org/abs/2409.07414'>[arXiv]
+                                    <a href='https://github.com/hmkx/NVRC'>[Code]
                                 </p></h6>
                             </div>
                         </div>
@@ -56,23 +57,42 @@
             <br>
 
             <div class="container-md">
-                <h2>Abstract</h2>
+            <h2>Abstract</h2>
+            <p>
+                Recent advances in implicit neural representation (INR)-based video coding have demonstrated its potential to compete with both conventional and other learning-based approaches. With INR methods, a neural network is trained to overfit a video sequence, with its parameters compressed to obtain a compact representation of the video content. However, although promising results have been achieved, the best INR-based methods are still out-performed by the latest standard codecs, such as VVC VTM, partially due to the simple model compression techniques employed. In this paper, rather than focusing on representation architectures, which is a common focus in many existing works, we propose a novel INR-based video compression framework, Neural Video Representation Compression (NVRC), targeting compression of the representation. Based on its novel quantization and entropy coding approaches, NVRC is the first framework capable of optimizing an INR-based video representation in a fully end-to-end manner for the rate-distortion trade-off. To further minimize the additional bitrate overhead introduced by the entropy models, NVRC also compresses all the network, quantization and entropy model parameters hierarchically. Our experiments show that NVRC outperforms many conventional and learning-based benchmark codecs, with a 23% average coding gain over VVC VTM (Random Access) on the UVG dataset, measured in PSNR. As far as we are aware, this is the first time an INR-based video codec achieving such performance.
+            </p>
+            <img src="figs/framework.png" width="100%" alt="">
+            </div>
+
+            <hr/>
+            <div class="container-md">
+                <h2>Results</h2>
+                <h4>UVG dataset</h4>
+                <img src="figs/uvg_psnr.png" width="48%" alt=""> 
+                <img src="figs/uvg_msssim.png" width="48%" alt=""> 
+                <h4>MCL-JCV dataset</h4>
+                <img src="figs/mcl_psnr.png" width="48%" alt=""> 
+                <img src="figs/mcl_msssim.png" width="48%" alt="">
+            </div>
+
+            <hr/>
+            <div class="container-md">
+                <h2>Qualitative Results</h2>
+                <img src="figs/jockey.png" width="48%" alt=""> 
+                <img src="figs/readysetgo.png" width="48%" alt="">
                 <p>
-                    Recent advances in implicit neural representation (INR)-based video coding have demonstrated its potential to compete with both conventional and other learning-based approaches. With INR methods, a neural network is trained to overfit a video sequence, with its parameters compressed to obtain a compact representation of the video content. However, although promising results have been achieved, the best INR-based methods are still out-performed by the latest standard codecs, such as VVC VTM, partially due to the simple model compression techniques employed. In this paper, rather than focusing on representation architectures as in many existing works, we propose a novel INR-based video compression framework, Neural Video Representation Compression (NVRC), targeting compression of the representation. Based on the novel entropy coding and quantization models proposed, NVRC, for the first time, is able to optimize an INR-based video codec in a fully end-to-end manner. To further minimize the additional bitrate overhead introduced by the entropy models, we have also proposed a new model compression framework for coding all the network, quantization and entropy model parameters hierarchically. Our experiments show that NVRC outperforms many conventional and learning-based benchmark codecs, with a 24% average coding gain over VVC VTM (Random Access) on the UVG dataset, measured in PSNR. As far as we are aware, this is the first time an INR-based video codec achieving such performance. The implementation of NVRC will be released.
+                    Comparison between the outputs of HiNeRV and the proposed NVRC, on the UVG Jockey (left) and ReadySetGo (right) sequences.
                 </p>
-                </div>
-    
+            </div>
+
             <hr/>
             <div class="container-md">
             <h2>Citation</h2>
-<pre class="citation">@misc{kwan2024nvrc,
+<pre class="citation">@inproceedings{kwan2024nvrc,
     title={NVRC: Neural Video Representation Compression}, 
     author={Ho Man Kwan and Ge Gao and Fan Zhang and Andrew Gower and David Bull},
-    year={2024},
-    eprint={2409.07414},
-    archivePrefix={arXiv},
-    primaryClass={cs.CV},
-    url={https://arxiv.org/abs/2409.07414}, 
+    booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+    year={2024}
 }</pre>
             </div>
         </div>

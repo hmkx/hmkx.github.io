@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+   
+    <title>Ultra-lightweight Neural Video Representation Compression</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/5.0.0/normalize.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.1.0/css/all.css">
+    <link rel="stylesheet" href="https://cdn.rawgit.com/jpswalsh/academicons/master/css/academicons.min.css">
+    <style>
+        .image-box {
+            display: flex;
+            font-style: italic;
+        }
+        .image {
+            margin: 5px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body id="page-top">
+    <div class="page-container">
+        <div class="inner">
+            <div class="container">
+                <div class="row">
+                    <div class="row vertical-align">
+                        <div class="col-md-7">
+                            <div class="title">
+                                <h1><center>Ultra-lightweight Neural Video Representation Compression</center></h1>
+                                <h4><center>PCS 2025</center></h4>
+                                </br>
+                                <p><center>Ho Man Kwan&dagger; · Tianhao Peng&dagger; · Ge Gao&dagger; · Fan Zhang&dagger; · Mike Nilsson&Dagger; · Andrew Gower&Dagger; · David Bull&dagger;</center></p>
+                                <center>&dagger;Visual Information Lab, University of Bristol, UK</center>
+                                <center>&Dagger;Network Connectivity Services Research, BT, UK</center>
+                                </br>
+                                <h6><p>
+                                    <a href='https://arxiv.org/abs/2512.04019'>[arXiv]
+                                </p></h6>
+                            </div>
+                        </div>
+                        <div class="col-md-2">
+                            <p><a href='https://www.bristol.ac.uk'><img src="../uob-logo.svg" width="100%" height="20%" alt=""></a></p>
+                            <p><a href='https://www.bristol.ac.uk/vision-institute'><img src="../bvilogo.svg" width="100%" height="20%" alt=""></a></p>
+                            <p><a href='https://vilab.blogs.bristol.ac.uk'><img src="../VIL_logo.svg" width="100%" height="20%" alt=""></a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <br>
+
+            <div class="container-md">
+            <h2>Abstract</h2>
+            <p>
+                Recent works have demonstrated the viability of utilizing over-fitted implicit neural representations (INRs) as alternatives to autoencoder-based models for neural video compression. Among these INR-based video codecs, Neural Video Representation Compression (NVRC) was the first to adopt a fully end-to-end compression framework that compresses INRs, achieving state-of-the-art performance. Moreover, some recently proposed lightweight INRs have shown comparable performance to their baseline codecs with computational complexity lower than 10 kMACs/pixel. In this work, we extend NVRC toward lightweight representations, and propose NVRC-Lite, which incorporates two key changes. Firstly, we integrated multi-scale feature grids into our lightweight neural representation, and the use of higher resolution grids significantly improves the performance of INRs at low complexity. Secondly, we address the issue that existing INRs typically leverage autoregressive models for entropy coding: these are effective but impractical due to their slow coding speed. In this work, we propose an octree-based context model for entropy coding high-dimensional feature grids, which accelerates the entropy coding module of the model. Our experimental results demonstrate that NVRC-Lite outperforms C3, one of the best lightweight INR-based video codecs, with up to 21.03% and 23.06% BD-rate savings when measured in PSNR and MS-SSIM, respectively, while achieving 8.4x encoding and 2.5x decoding speedup.
+            </p>
+            </div>
+
+            <hr/>
+            <div class="container-md">
+                <h2>Results</h2>
+                <img src="figs/uvg_psnr.png" width="48%" alt=""> 
+                <img src="figs/hevcb_psnr.png" width="48%" alt="">
+                <p>
+                    Rate-distortion curves on the UVG (left) and HEVC-B (right) datasets.
+                </p>
+            </div>
+
+            <hr/>
+            <div class="container-md">
+                <h2>Qualitative Results</h2>
+                <div class="image-box">
+                    <div class="image">
+                        <img src="figs/c3_jockey.png" width="100%"/>
+                        <p>C3</p>
+                    </div>
+                    <div class="image">
+                        <img src="figs/ours_jockey.png" width="100%"/>
+                        <p>NVRC-Lite (ours)</p>
+                    </div>
+                </div>
+                <div class="image-box">
+                    <div class="image">
+                        <img src="figs/c3_basketball.png" width="100%"/>
+                        <p>C3</p>
+                    </div>
+                    <div class="image">
+                        <img src="figs/ours_basketball.png" width="100%"/>
+                        <p>NVRC-Lite (ours)</p>
+                    </div>
+                </div>
+            </div>
+
+            <hr/>
+            <div class="container-md">
+            <h2>Citation</h2>
+<pre class="citation">@inproceedings{kwan2025ultra,
+    title={Ultra-lightweight Neural Video Representation Compression}, 
+    author={Ho Man Kwan and Tianhao Peng and Ge Gao and Fan Zhang and Mike Nilsson and Andrew Gower and David Bull},
+    booktitle={Picture Coding Symposium (PCS)},
+    year={2025}
+}</pre>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -40,8 +40,9 @@
                                 <center>&dagger;Visual Information Lab, University of Bristol, UK</center>
                                 <center>&Dagger;Immersive Content & Comms Research, BT, UK</center>
                                 </br>
-                                <h6><p></p>
+                                <h6><p>
                                     <a href='https://arxiv.org/abs/2402.01596'>[arXiv]
+                                    <a href='https://github.com/hmkx/MV-HiNeRV'>[Code]
                                 </p></h6>
                             </div>
                         </div>
@@ -58,20 +59,48 @@
             <div class="container-md">
             <h2>Abstract</h2>
             <p>
-                Recent work on implicit neural representations (INRs) has evidenced their potential for efficiently representing and encoding conventional video content. In this paper we, for the first time, extend their application to immersive (multi-view) videos, by proposing MV-HiNeRV, a new INR-based immersive video codec. MV-HiNeRV is an enhanced version of a state-of-the-art INR-based video codec, HiNeRV, which was developed for single-view video compression. We have modified the model to learn a different group of feature grids for each view, and share the learnt network parameters among all views. This enables the model to effectively exploit the spatio-temporal and the inter-view redundancy that exists within multi-view videos. The proposed codec was used to compress multi-view texture and depth video sequences in the MPEG Immersive Video (MIV) Common Test Conditions, and tested against the MIV Test model (TMIV) that uses the VVenC video codec. The results demonstrate the superior performance of MV-HiNeRV, with significant coding gains (up to 72.33%) over TMIV. The implementation of MV-HiNeRV will be published for further development and evaluation.
+                Recent work on implicit neural representations (INRs) has evidenced their potential for efficiently representing and encoding conventional video content. In this paper we, for the first time, extend their application to immersive (multi-view) videos, by proposing MV-HiNeRV, a new INR-based immersive video codec. MV-HiNeRV is an enhanced version of a state-of-the-art INR-based video codec, HiNeRV, which was developed for single-view video compression. We have modified the model to learn a different group of feature grids for each view, and share the learnt network parameters among all views. This enables the model to effectively exploit the spatio-temporal and the inter-view redundancy that exists within multi-view videos. The proposed codec was used to compress multi-view texture and depth video sequences in the MPEG Immersive Video (MIV) Common Test Conditions, and tested against the MIV Test model (TMIV) that uses the VVenC video codec. The results demonstrate the superior performance of MV-HiNeRV, with significant coding gains (up to 72.33%) over TMIV.
             </p>
+            <center><img src="figs/framework.png" width="70%" alt=""></center>
+            </div>
+
+            <hr/>
+            <div class="container-md">
+                <h2>Results</h2>
+                <img src="figs/rd_b02.png" width="32%" alt=""> 
+                <img src="figs/rd_d01.png" width="32%" alt=""> 
+                <img src="figs/rd_e01.png" width="32%" alt=""> 
+                <img src="figs/rd_j02.png" width="32%" alt=""> 
+                <img src="figs/rd_j04.png" width="32%" alt=""> 
+                <img src="figs/rd_w01.png" width="32%" alt="">
+                <p>
+                    IV-PSNR results of TMIV and MV-HiNeRV on the MIV CTC sequences.
+                </p>
+            </div>
+
+            <hr/>
+            <div class="container-md">
+                <h2>Qualitative Results</h2>
+                <img src="figs/visual1.png" width="100%" alt="">
+                <br><br>
+                <img src="figs/visual2.png" width="100%" alt="">
+                <br><br>
+                <img src="figs/visual3.png" width="100%" alt="">
+                <br><br>
+                <img src="figs/visual4.png" width="100%" alt="">
+                <p>
+                    Visual comparison between the best reference, TMIV and MV-HiNeRV (bitrates as labelled).
+                </p>
             </div>
 
             <hr/>
             <div class="container-md">
             <h2>Citation</h2>
-<pre class="citation">@inproceedings{
-    author       = {Ho Man Kwan and Fan Zhang and Andrew Gower and David Bull},
-    title        = {Immersive Video Compression Using Implicit Neural Representations},
-    booktitle    = {{PCS}},
-    pages        = {1--5},
-    publisher    = {{IEEE}},
-    year         = {2024}
+<pre class="citation">@inproceedings{kwan2024immersive,
+    title={Immersive Video Compression using Implicit Neural Representations}, 
+    author={Ho Man Kwan and Fan Zhang and Andrew Gower and David Bull},
+    booktitle={Picture Coding Symposium (PCS)},
+    year={2024}
 }</pre>
             </div>
         </div>

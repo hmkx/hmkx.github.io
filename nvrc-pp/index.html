@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+   
+    <title>Enhanced Neural Video Representation Compression Across Extreme Complexity and Quality Scales</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/5.0.0/normalize.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.1.0/css/all.css">
+    <link rel="stylesheet" href="https://cdn.rawgit.com/jpswalsh/academicons/master/css/academicons.min.css">
+    <style>
+        .image-box {
+            display: flex;
+            font-style: italic;
+        }
+        .image {
+            margin: 5px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body id="page-top">
+    <div class="page-container">
+        <div class="inner">
+            <div class="container">
+                <div class="row">
+                    <div class="row vertical-align">
+                        <div class="col-md-7">
+                            <div class="title">
+                                <h1><center>Enhanced Neural Video Representation Compression Across Extreme Complexity and Quality Scales</center></h1>
+                                <h4><center>ECCV 2026</center></h4>
+                                </br>
+                                <p><center>Ho Man Kwan*&dagger; · Tianhao Peng*&dagger; · Fan Zhang&dagger; · Mike Nilsson&Dagger; · Andrew Gower&Dagger; · David Bull&dagger;</center></p>
+                                <center>&dagger;Visual Information Lab, University of Bristol, UK</center>
+                                <center>&Dagger;Network Connectivity Services Research, BT, UK</center>
+                                <center>*Equal contribution</center>
+                                </br>
+                                <h6><p>
+                                    <a href='https://arxiv.org/abs/2606.28163'>[arXiv]
+                                </p></h6>
+                            </div>
+                        </div>
+                        <div class="col-md-2">
+                            <p><a href='https://www.bristol.ac.uk'><img src="../uob-logo.svg" width="100%" height="20%" alt=""></a></p>
+                            <p><a href='https://www.bristol.ac.uk/vision-institute'><img src="../bvilogo.svg" width="100%" height="20%" alt=""></a></p>
+                            <p><a href='https://vilab.blogs.bristol.ac.uk'><img src="../VIL_logo.svg" width="100%" height="20%" alt=""></a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <br>
+
+            <div class="container-md">
+            <h2>Abstract</h2>
+            <p>
+                Implicit neural representations (INRs) have recently emerged as a promising approach to video compression, delivering competitive rate-distortion performance alongside rapid decoding. However, existing neural video codecs struggle to balance complexity and scalability. Lightweight models often suffer from degraded compression performance when scaled to different bitrate/quality levels, whereas high-performance models exhibit limited scalability, as their model complexity typically increases with quality. This lack of a unified architecture capable of maintaining consistent complexity across a wide range of bitrates severely limits their diverse real-world deployment.
+            </p>
+            <p>
+                To address these challenges, we introduce NVRC++, a novel INR-based video codec that utilizes a lightweight INR with multiple high-resolution feature grids, providing high scalability at any given complexity level. This is paired with an optimization framework that enables efficient overfitting on high-resolution grids for long video sequences, thereby exploiting spatio-temporal redundancies without prohibitive computational or memory overhead. Additionally, an advanced entropy model is designed for efficiently compressing the high-dimensional grid parameters. As a result, NVRC++ provides four complexity levels (from 7 kMACs/pixel to 360 kMACs/pixel), each spanning wide bitrate and quality ranges while supporting real-time decoding. The experimental results show that NVRC++ offers a much faster decoding speed (up to 8.5x) compared to the SOTA INR-based video codec, NVRC, while delivering comparable performance.
+            </p>
+            <img src="figs/framework.png" width="100%" alt="">
+            </div>
+
+            <hr/>
+            <div class="container-md">
+                <h2>Complexity-Performance Trade-off</h2>
+                <img src="figs/tradeoff.png" width="100%" alt="">
+                <p>
+                    BD-rate (vs. x265 <i>veryslow</i>, UVG, PSNR) against (a) synthesis-only decoding speed, (b) full decoding speed, and (c) computational complexity. NVRC++ (S1-S4) offers a superior trade-off at every complexity level from 7 to 360 kMACs/pixel, with 34-365 FPS 1080p decoding on a single consumer GPU.
+                </p>
+            </div>
+
+            <hr/>
+            <div class="container-md">
+                <h2>Results</h2>
+                <h4>UVG dataset</h4>
+                <img src="figs/uvg_psnr.png" width="48%" alt=""> 
+                <img src="figs/uvg_msssim.png" width="48%" alt=""> 
+                <h4>MCL-JCV dataset</h4>
+                <img src="figs/mcl_psnr.png" width="48%" alt=""> 
+                <img src="figs/mcl_msssim.png" width="48%" alt="">
+            </div>
+
+            <hr/>
+            <div class="container-md">
+                <h2>Qualitative Results</h2>
+                <img src="figs/visual1.png" width="100%" alt="">
+                <br><br>
+                <img src="figs/visual2.png" width="100%" alt="">
+                <p>
+                    At similar or lower bitrates, NVRC++ recovers finer detail than NVRC and DCVC-RT.
+                </p>
+            </div>
+
+            <hr/>
+            <div class="container-md">
+            <h2>Citation</h2>
+<pre class="citation">@inproceedings{kwan2026enhanced,
+    title={Enhanced Neural Video Representation Compression Across Extreme Complexity and Quality Scales}, 
+    author={Ho Man Kwan and Tianhao Peng and Fan Zhang and Mike Nilsson and Andrew Gower and David Bull},
+    booktitle={European Conference on Computer Vision (ECCV)},
+    year={2026}
+}</pre>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
